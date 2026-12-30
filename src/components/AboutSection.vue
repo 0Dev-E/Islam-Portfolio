@@ -11,14 +11,20 @@
                   <span class="text-gradient d-inline">About</span>
                 </h2>
                 <p class="text-muted">
-                  PHP / Laravel Developer with 5 years of experience in web application development
-                  and full-stack development. Experienced in building and maintaining web
-                  applications using PHP, Laravel, Vue.js, JavaScript and SQL. Strong background in
-                  backend development, database management, application troubleshooting and
-                  developing business-focused web solutions. Experienced in working across frontend
-                  and backend environments and contributing to project management and team
-                  coordination. Currently seeking a PHP/Laravel or Full-Stack Developer.
+                  PHP/Laravel full-stack developer who builds web applications with Laravel, Vue.js and MySQL, including
+                  REST APIs,
+                  multi-role systems and database design. Also experienced with .NET and React, and has led a team of 5
+                  developers.
                 </p>
+                <div>
+                  <strong>Technical Skills</strong>
+                </div>
+                <div>
+                  <strong>Backend:</strong> PHP, Laravel, MVC, object-oriented programming, REST APIs
+                </div>
+                <div><strong>Frontend: </strong>JavaScript, Vue.js, HTML5, CSS3, Bootstrap, jQuery, AJAX</div>
+                <div><strong>Databases:</strong>MySQL, SQL Server, database design, query optimization</div>
+                <div><strong>Tools:</strong>Git, GitHub, Postman, Swagger</div>
               </div>
             </div>
           </div>
@@ -40,11 +46,8 @@
               <h2 class="text-primary fw-bolder mb-0">Experience</h2>
               <!-- Download resume button-->
               <!-- Note: Set the link href target to a PDF file within your project-->
-              <a
-                class="btn btn-primary btn-lg px-3 py-3 me-sm-2 fs-6 fw-bolder"
-                href="/cv/islam-cv.pdf"
-                download
-                >Download CV
+              <a class="btn btn-primary btn-lg px-3 py-3 me-sm-2 fs-6 fw-bolder" href="/cv/islam_cv.pdf"
+                download>Download CV
               </a>
             </div>
             <!-- Experience Card 1-->
@@ -55,7 +58,7 @@
                     <div class="bg-light p-4 rounded-4">
                       <div class="text-primary fw-bolder mb-2">2025 - Present</div>
                       <div class="small fw-bolder">Full-Stack Developer</div>
-                      <div class="small text-muted">DevE Platform (Personal Project)</div>
+                      <div class="small text-muted">DevE Platform </div>
                       <div class="small text-muted">Remote</div>
                       <span class="badge bg-warning text-dark mt-2">In Development</span>
                     </div>
@@ -361,8 +364,8 @@
                         <strong>
                           Built a complete Gym Administration System for managing gym operations
                           including member management, class scheduling, billing, and attendance
-                          tracking. Full-stack development with PHP, JavaScript,Api swegger testing
-                          , Control-webpanal [CWP] , and MySQL.
+                          tracking. Full-stack development with PHP, JavaScript,Api Postman testing
+                          , Control-web panel [CWP] , and MySQL.
                         </strong>
                       </p>
                       <div class="achievement-list">
@@ -421,8 +424,8 @@
                         <strong>
                           Developed a comprehensive Insects Website and Administration System for
                           tracking and managing insect data with real-time processing and reporting
-                          capabilities. Full-stack development with PHP, JavaScript, Api swegger
-                          testing , Control-webpanal [CWP] , and SQL.
+                          capabilities. Full-stack development with PHP, JavaScript, Api Postman
+                          testing , Control-web panel [CWP] , and SQL.
                         </strong>
                       </p>
                       <div class="achievement-list">
@@ -528,9 +531,7 @@
                     <div class="tech-tags mt-3">
                       <span class="badge bg-light text-dark me-1">Computer Science</span>
                       <span class="badge bg-light text-dark me-1">Information Systems</span>
-                      <span class="badge bg-light text-dark me-1"
-                        >Management Information Systems</span
-                      >
+                      <span class="badge bg-light text-dark me-1">Management Information Systems</span>
                       <span class="badge bg-light text-dark me-1">EQF Level 6</span>
                     </div>
                   </div>
